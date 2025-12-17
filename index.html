@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EJ Resource Directory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="titleText">Richmond, VA Environmental Justice Resource Directory</h1>
+  </header>
+
+  <section id="controls">
+    <input id="searchBar" type="text" placeholder="Search resources..." />
+
+    <!-- Categories dropdown -->
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+    </select>
+
+    <div id="fontButtons">
+      <button onclick="adjustFontSize(1)">A+</button>
+      <button onclick="adjustFontSize(-1)">A-</button>
+    </div>
+  </section>
+
+  <section id="resourcesContainer"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

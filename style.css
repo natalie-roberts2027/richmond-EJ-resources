@@ -1,0 +1,78 @@
+:root {
+  --accent: #2c5f2d;
+  --bg: #f5f5f5;
+  --card-bg: #ffffff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+}
+
+header {
+  background: var(--accent);
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+
+#controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  padding: 12px;
+  background: #e8f3e8;
+  flex-wrap: wrap;
+}
+
+#searchBar {
+  padding: 12px;
+  width: 260px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+}
+
+select, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+
+#resourcesContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  padding: 20px;
+}
+
+.resourceCard {
+  background: var(--card-bg);
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+  cursor: pointer;
+}
+
+.resourceCard h3 {
+  color: var(--accent);
+  margin-top: 0;
+}
+
+.category-bubble {
+  display: inline-block;
+  background: #dcefdc;
+  color: #1b4c1b;
+  padding: 4px 10px;
+  border-radius: 14px;
+  margin: 3px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.resourceDetails {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  display: none;
+}
